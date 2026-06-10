@@ -1,0 +1,14 @@
+# Ignore large model artifacts
+main/artifacts/rf_pipeline.joblib
+
+# Ignore Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Local logs
+*.log
+streamlit_*.log
